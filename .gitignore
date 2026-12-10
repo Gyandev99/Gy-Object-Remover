@@ -1,0 +1,23 @@
+# Build & Executable files
+dist/
+build/
+*.exe
+*.spec
+__pycache__/
+*.py[cod]
+
+# Heavy LaMa AI Model & Cache files
+models/
+lama/
+.cache/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.bin
+*.safetensors
+
+# Virtual environments & IDE
+.venv/
+venv/
+.vscode/

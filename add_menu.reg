@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\GyObjectRemover]
+@="Open with Gy Object Remover"
+"Icon"="imageres.dll,-67"
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\GyObjectRemover\command]
+@="\"D:\\AI_Watermark_Remover\\Gy Object Remover.bat\" \"%1\""
