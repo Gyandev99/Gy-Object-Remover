@@ -5,6 +5,8 @@ build/
 *.spec
 __pycache__/
 *.py[cod]
+*.pyc
+installer_output/
 
 # Heavy LaMa AI Model & Cache files
 models/
@@ -21,3 +23,6 @@ lama/
 .venv/
 venv/
 .vscode/
+
+
+
